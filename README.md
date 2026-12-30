@@ -16,12 +16,12 @@ A Claude skill that converts any recipe into a beautiful tabular card — ingred
 |---|:---:|:---:|:---:|:---:|
 | Unsalted butter — 4 oz / 115 g | ● | | | |
 | Granulated sugar — 1 cup / 200 g | | ● | | |
-| Pure vanilla extract — ¼ tsp / 2.5 mL | | ● | | |
-| Fresh-brewed espresso — 1 shot / 60 mL | | | ● | |
+| Pure vanilla extract — ¼ tsp / 1.2 mL | | ● | | |
+| Fresh-brewed espresso — 1 shot / 30 mL | | | ● | |
 | Large eggs — 2 / 100 g | | | ● | |
-| All-purpose flour — ½ cup / 80 g | | | | ● |
-| Dutch-process cocoa powder — ⅓ cup / 80 g | | | | ● |
-| Baking soda — ¼ tsp / 1.3 g | | | | ● |
+| All-purpose flour — ½ cup / 60 g | | | | ● |
+| Dutch-process cocoa powder — ⅓ cup / 30 g | | | | ● |
+| Baking soda — ¼ tsp / 1.2 g | | | | ● |
 | Table salt — ¼ tsp / 1.5 g | | | | ● |
 
 > **Step 5 🔥 Bake** — Pour batter into a buttered 8×8-in pan · Bake at 350 °F (175 °C) for 30–40 min · Toothpick should come out with moist crumbs · Cool completely before cutting
