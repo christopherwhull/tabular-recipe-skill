@@ -28,6 +28,10 @@ A Claude skill that converts any recipe into a beautiful tabular card — ingred
 
 Live artifact: https://claude.ai/artifact/AWgC9zuLRTCL8JjS4Mv2Kp
 
+## The same recipe as a flowchart
+
+![Flowchart: preheat and butter the pan, melt butter, mix in sugar and vanilla, stir in espresso and eggs, fold in dry ingredients, bake 30 minutes, test with a toothpick, bake a few more minutes if needed, then cool and cut.](docs/brownie-flowchart.svg)
+
 ## Card layout
 
 ```
