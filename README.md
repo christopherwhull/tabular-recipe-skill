@@ -2,7 +2,7 @@
 
 Documentation: [christopherwhull.github.io/tabular-recipe-skill/](https://christopherwhull.github.io/tabular-recipe-skill/)
 
-A Claude skill that converts any recipe into a beautiful tabular card — ingredients as rows, cooking actions as numbered step columns, with a dot marking which ingredients belong to each step.
+A Claude skill that converts any recipe into a beautiful tabular card — ingredients as rows, cooking actions as numbered step columns, with a dot marking which ingredients belong to each step. Amounts appear twice: in cups, tablespoons and teaspoons, and in metric.
 
 ## Example
 
@@ -12,38 +12,37 @@ A Claude skill that converts any recipe into a beautiful tabular card — ingred
 
 **Output** — a published artifact:
 
-| Ingredient | Step 1 · Melt | Step 2 · Mix | Step 3 · Mix | Step 4 · Fold In |
-|---|:---:|:---:|:---:|:---:|
-| Unsalted butter — 4 oz / 115 g | ● | | | |
-| Granulated sugar — 1 cup / 200 g | | ● | | |
-| Pure vanilla extract — ¼ tsp / 1.2 mL | | ● | | |
-| Fresh-brewed espresso — 1 shot / 30 mL | | | ● | |
-| Large eggs — 2 / 100 g | | | ● | |
-| All-purpose flour — ½ cup / 60 g | | | | ● |
-| Dutch-process cocoa powder — ⅓ cup / 30 g | | | | ● |
-| Baking soda — ¼ tsp / 1.2 g | | | | ● |
-| Table salt — ¼ tsp / 1.5 g | | | | ● |
+| Ingredient | US / Imperial | Metric | Step 1 · Melt | Step 2 · Mix | Step 3 · Stir in | Step 4 · Fold in |
+|---|---|---|:---:|:---:|:---:|:---:|
+| Unsalted butter | ½ cup (8 tbsp) | 115 g | ● |   |   |   |
+| Granulated sugar | 1 cup | 200 g |   | ● |   |   |
+| Pure vanilla extract | ¼ tsp | 1.2 mL |   | ● |   |   |
+| Fresh-brewed espresso | 2 tbsp (1 shot) | 30 mL |   |   | ● |   |
+| Large eggs | 2 | 100 g |   |   | ● |   |
+| All-purpose flour | ½ cup | 60 g |   |   |   | ● |
+| Cocoa powder | ⅓ cup | 30 g |   |   |   | ● |
+| Baking soda | ¼ tsp | 1.2 g |   |   |   | ● |
+| Table salt | ¼ tsp | 1.5 g |   |   |   | ● |
 
-> **Step 5 🔥 Bake** — Pour batter into a buttered 8×8-in pan · Bake at 350 °F (175 °C) for 30–40 min · Toothpick should come out with moist crumbs · Cool completely before cutting
+> **Step 5 🔥 Bake** — Pour batter into a buttered 8×8 in / 20×20 cm pan · Bake at 350 °F (175 °C) for 30–40 min · Toothpick should come out with moist crumbs · Cool completely before cutting
 
 Live artifact: https://claude.ai/artifact/AWgC9zuLRTCL8JjS4Mv2Kp
 
 ## Card layout
 
 ```
-┌─────────────────────────────────────────────────────┐
-│  Fudgy Espresso Brownies                            │  ← recipe name + tagline
-│  Dense, glossy — one bowl, done in under an hour.  │
-├─────────────────────────────────────────────────────┤
-│  🧈 Butter & flour pan  ·  🌡 350°F  ·  ⏱ ~50 min │  ← setup + total time
-├──────────────────┬────────┬────────┬────────┬───────┤
-│ Ingredient       │ Step 1 │ Step 2 │ Step 3 │ Step 4│  ← action columns
-│                  │ Melt   │ Mix    │ Mix    │ Fold  │
-├──────────────────┼────────┼────────┼────────┼───────┤
-│ Each ingredient  │   ●    │        │        │       │  ← dot = used in step
-├──────────────────┴────────┴────────┴────────┴───────┤
-│ Step 5 🔥  Bake at 350°F · 30–40 min · Cool first  │  ← final step as row
-└─────────────────────────────────────────────────────┘
+┌────────────────────────────────────────────────────────────────┐
+│  Fudgy Espresso Brownies                                       │  ← recipe name + tagline
+│  Dense, glossy: one bowl, done in under an hour.               │
+├────────────────────────────────────────────────────────────────┤
+│  Preheat to 350 °F / 175 °C  ·  Butter an 8×8 in / 20×20 cm pan│  ← setup
+├────────────────┬───────────────┬────────┬──────┬──────┬────────┤
+│ Ingredient     │ US / Imperial │ Metric │ Melt │ Mix  │ Fold in│  ← amounts, then steps
+├────────────────┼───────────────┼────────┼──────┼──────┼────────┤
+│ Sugar          │ 1 cup         │ 200 g  │      │  ●   │        │  ← dot = used in step
+├────────────────┴───────────────┴────────┴──────┴──────┴────────┤
+│ Bake at 350 °F / 175 °C  ·  30–40 min  ·  Cool first           │  ← final step as row
+└────────────────────────────────────────────────────────────────┘
 ```
 
 ## Install

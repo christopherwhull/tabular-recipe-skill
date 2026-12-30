@@ -33,7 +33,7 @@
   /* Recipe card: layout and palette from SKILL.md, same in light and dark mode */
   .card { --green-dark:#1a3d22; --green-mid:#3a7d44; --green-light:#f0f7f1; --green-pale:#f8fdf8;
           --green-stripe:#c8dfc9; --green-bake:#eaf4eb; --dot-color:#3a7d44;
-          position:relative; max-width:720px; margin:0 auto; overflow-x:auto; background:#fff; color:#1f2a21;
+          position:relative; max-width:820px; margin:0 auto; overflow-x:auto; background:#fff; color:#1f2a21;
           border:1px solid var(--green-mid); border-radius:10px; box-shadow:0 6px 24px rgba(0,0,0,.18);
           font-family:"Helvetica Neue",Arial,sans-serif; font-size:0.92rem; line-height:1.4; }
   .card th, .card td { border:0; border-bottom:1px solid var(--green-stripe); background:none; padding:9px 12px; vertical-align:middle; }
@@ -45,7 +45,7 @@
   .card .head th:first-child { text-align:left; vertical-align:bottom; }
   .card .head span, .card .head small { display:block; font-weight:normal; font-size:0.78rem; }
   .card tbody th { text-align:left; font-weight:600; }
-  .card tbody th span { font-weight:normal; font-size:0.8rem; color:#55665a; display:block; }
+  .card tbody td.q { text-align:left; font-size:0.85rem; color:#3d4d41; }
   .card tbody tr:nth-child(even) { background:var(--green-pale); }
   .card tbody td { text-align:center; border-left:1px solid var(--green-stripe); }
   .card .d { display:inline-block; width:10px; height:10px; border-radius:50%; background:var(--dot-color); }
@@ -53,11 +53,13 @@
   .card tfoot th { text-align:left; white-space:nowrap; }
   @media (max-width:600px) {
     .wrap { padding:24px 14px; }
-    .card { font-size:0.8rem; }
-    .card th, .card td { padding:7px 5px; overflow-wrap:normal; }
+    .card { font-size:0.74rem; }
+    .card th, .card td { padding:7px 3px; }
+    .card tbody td.q { font-size:0.72rem; }
+    .card .head small { display:none; }
     .card .title { padding:16px 10px; }
     .card .title strong { font-size:1.3rem; }
-    .card .head span, .card .head small { font-size:0.68rem; }
+    .card .head span { font-size:0.62rem; }
     .card tfoot th { white-space:normal; }
   }
 </style>
@@ -71,25 +73,25 @@
 <h2>See it work</h2>
 <p>Paste a recipe in any format:</p>
 <blockquote class="input">4 oz unsalted butter, 1 cup sugar, 1/4 tsp vanilla, 1 shot espresso, 2 eggs, 1/2 cup flour, 1/3 cup cocoa powder, 1/4 tsp baking soda, 1/4 tsp salt. Melt butter, mix in sugar and vanilla, stir in espresso and eggs, fold in dry ingredients, bake at 350°F for 30-40 min.</blockquote>
-<p>The skill turns it into a card like this. Read down a column to see what goes in at that step.</p>
+<p>The skill turns it into a card like this. Amounts are shown in cups and spoons and in metric. Read down a step column to see what goes in.</p>
 <div class="card" role="region" aria-label="Example recipe card" tabindex="0"><table>
 <thead>
-<tr><th class="title" colspan="5"><strong>Fudgy Espresso Brownies</strong><em>Dense, glossy and deeply chocolatey: one bowl, done in under an hour.</em></th></tr>
-<tr><td class="setup" colspan="5">🌡 Preheat oven to 350 °F / 175 °C &nbsp;·&nbsp; 🧈 Butter an 8×8-inch pan</td></tr>
-<tr class="head"><th scope="col">Ingredient</th><th scope="col"><span>Step 1</span>Melt<small>in saucepan</small></th><th scope="col"><span>Step 2</span>Mix<small>off heat</small></th><th scope="col"><span>Step 3</span>Stir in<small>until glossy</small></th><th scope="col"><span>Step 4</span>Fold in<small>gently</small></th></tr>
+<tr><th class="title" colspan="7"><strong>Fudgy Espresso Brownies</strong><em>Dense, glossy and deeply chocolatey: one bowl, done in under an hour.</em></th></tr>
+<tr><td class="setup" colspan="7">🌡 Preheat oven to 350 °F / 175 °C &nbsp;·&nbsp; 🧈 Butter an 8×8 in / 20×20 cm pan</td></tr>
+<tr class="head"><th scope="col">Ingredient</th><th scope="col">US / Imperial<small>cups, tbsp, tsp</small></th><th scope="col">Metric<small>g, mL</small></th><th scope="col"><span>Step 1</span>Melt<small>in saucepan</small></th><th scope="col"><span>Step 2</span>Mix<small>off heat</small></th><th scope="col"><span>Step 3</span>Stir in<small>until glossy</small></th><th scope="col"><span>Step 4</span>Fold in<small>gently</small></th></tr>
 </thead>
 <tbody>
-<tr><th scope="row">Unsalted butter <span>4 oz / 115 g</span></th><td><span class="d"></span><span class="sr">used</span></td><td></td><td></td><td></td></tr>
-<tr><th scope="row">Granulated sugar <span>1 cup / 200 g</span></th><td></td><td><span class="d"></span><span class="sr">used</span></td><td></td><td></td></tr>
-<tr><th scope="row">Pure vanilla extract <span>¼ tsp / 1.2 mL</span></th><td></td><td><span class="d"></span><span class="sr">used</span></td><td></td><td></td></tr>
-<tr><th scope="row">Fresh-brewed espresso <span>1 shot / 30 mL</span></th><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td><td></td></tr>
-<tr><th scope="row">Large eggs <span>2 / 100 g</span></th><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td><td></td></tr>
-<tr><th scope="row">All-purpose flour <span>½ cup / 60 g</span></th><td></td><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td></tr>
-<tr><th scope="row">Cocoa powder <span>⅓ cup / 30 g</span></th><td></td><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td></tr>
-<tr><th scope="row">Baking soda <span>¼ tsp / 1.2 g</span></th><td></td><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td></tr>
-<tr><th scope="row">Table salt <span>¼ tsp / 1.5 g</span></th><td></td><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td></tr>
+<tr><th scope="row">Unsalted butter</th><td class="q">½ cup (8 tbsp)</td><td class="q">115 g</td><td><span class="d"></span><span class="sr">used</span></td><td></td><td></td><td></td></tr>
+<tr><th scope="row">Granulated sugar</th><td class="q">1 cup</td><td class="q">200 g</td><td></td><td><span class="d"></span><span class="sr">used</span></td><td></td><td></td></tr>
+<tr><th scope="row">Pure vanilla extract</th><td class="q">¼ tsp</td><td class="q">1.2 mL</td><td></td><td><span class="d"></span><span class="sr">used</span></td><td></td><td></td></tr>
+<tr><th scope="row">Fresh-brewed espresso</th><td class="q">2 tbsp (1 shot)</td><td class="q">30 mL</td><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td><td></td></tr>
+<tr><th scope="row">Large eggs</th><td class="q">2</td><td class="q">100 g</td><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td><td></td></tr>
+<tr><th scope="row">All-purpose flour</th><td class="q">½ cup</td><td class="q">60 g</td><td></td><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td></tr>
+<tr><th scope="row">Cocoa powder</th><td class="q">⅓ cup</td><td class="q">30 g</td><td></td><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td></tr>
+<tr><th scope="row">Baking soda</th><td class="q">¼ tsp</td><td class="q">1.2 g</td><td></td><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td></tr>
+<tr><th scope="row">Table salt</th><td class="q">¼ tsp</td><td class="q">1.5 g</td><td></td><td></td><td></td><td><span class="d"></span><span class="sr">used</span></td></tr>
 </tbody>
-<tfoot><tr><th scope="row">Step 5 🔥 Bake</th><td colspan="4">350 °F / 175 °C for 30–40 minutes, until a toothpick comes out with moist crumbs. Cool completely before cutting.</td></tr></tfoot>
+<tfoot><tr><th scope="row">Step 5 🔥 Bake</th><td colspan="6">350 °F / 175 °C for 30–40 minutes, until a toothpick comes out with moist crumbs. Cool completely before cutting.</td></tr></tfoot>
 </table></div>
 <h2>How to use it</h2>
 <p>Paste any ingredient list with its steps, or ask:</p>
