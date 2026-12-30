@@ -32,6 +32,19 @@ Live artifact: https://claude.ai/artifact/AWgC9zuLRTCL8JjS4Mv2Kp
 
 ![Flowchart: turn on the oven, use a 9 inch round pan if there is no 8×8 inch pan, butter it, melt butter, mix in sugar and vanilla, stir in espresso and eggs, fold in dry ingredients, wait until the oven is hot, bake 30 minutes, test with a toothpick, bake a few more minutes if needed, then cool and cut.](docs/brownie-flowchart.svg)
 
+The chart follows the same steps as the card and adds three yes/no checks:
+
+| Check | Yes | No |
+|---|---|---|
+| Do you have an 8×8 in / 20×20 cm pan? | Butter it | Use a 9 in / 23 cm round pan and butter that |
+| Is the oven at 350 °F / 175 °C? | Bake | Wait for it to heat up, then check again |
+| Does the toothpick come out with moist crumbs? | Cool and cut | Bake a few more minutes, then test again |
+
+- Turn the oven on first. The check comes just before baking, so you can mix the batter while it heats.
+- A 9 in / 23 cm round pan has almost the same area as the 8×8 in pan, so the baking time should be about the same.
+
+This flowchart was drawn separately. The skill itself makes only the card.
+
 ## Card layout
 
 ```
