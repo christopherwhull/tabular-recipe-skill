@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tabular Recipe Skill</title>
+<meta name="description" content="A Claude skill that turns any recipe into a table: ingredients as rows, cooking steps as columns.">
+<style>
+  :root { --fg:#1f2328; --muted:#59636e; --bg:#fff; --panel:#f6f8fa; --border:#d1d9e0; --accent:#1f3864; }
+  @media (prefers-color-scheme: dark) {
+    :root { --fg:#e6edf3; --muted:#9198a1; --bg:#0d1117; --panel:#161b22; --border:#30363d; --accent:#79a6ff; }
+  }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.6 -apple-system,"Segoe UI",Calibri,Helvetica,Arial,sans-serif; }
+  .wrap { max-width:900px; margin:0 auto; padding:32px 24px; }
+  h1 { color:var(--accent); font-size:1.8rem; line-height:1.25; margin:8px 0 12px; }
+  h2 { color:var(--accent); font-size:1.25rem; margin:36px 0 12px; }
+  a { color:var(--accent); }
+  .lead { font-size:1.1rem; }
+  .nav, footer { color:var(--muted); font-size:0.9rem; }
+  footer { border-top:1px solid var(--border); margin-top:40px; padding-top:16px; }
+  .scroll { overflow-x:auto; }
+  table { width:100%; border-collapse:collapse; }
+  th, td { text-align:left; vertical-align:top; padding:8px 12px; border:1px solid var(--border); }
+  th { background:var(--panel); }
+  td.dot, th.dot { text-align:center; }
+  code { font-family:Consolas,"Cascadia Code",monospace; font-size:0.9em; background:var(--panel); padding:1px 4px; border-radius:3px; }
+  pre { background:var(--panel); border:1px solid var(--border); border-radius:6px; padding:12px 14px; overflow-x:auto; }
+  pre code { background:none; padding:0; }
+  li { margin:4px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+<p class="nav"><a href="https://christopherwhull.github.io/">All projects</a> &middot; <a href="https://github.com/christopherwhull/tabular-recipe-skill">GitHub repository</a></p>
+<main>
+<h1>Tabular Recipe Skill</h1>
+<p class="lead">A Claude skill that turns any recipe into a one-page table. Ingredients are the rows, cooking steps are the columns, and a dot shows what goes in when.</p>
+<h2>Example: fudgy espresso brownies</h2>
+<div class="scroll"><table>
+<thead><tr><th scope="col">Ingredient</th><th scope="col" class="dot">1. Melt</th><th scope="col" class="dot">2. Mix</th><th scope="col" class="dot">3. Mix</th><th scope="col" class="dot">4. Fold in</th></tr></thead>
+<tbody>
+<tr><td>Unsalted butter, 4 oz / 115 g</td><td class="dot">●</td><td class="dot"></td><td class="dot"></td><td class="dot"></td></tr>
+<tr><td>Granulated sugar, 1 cup / 200 g</td><td class="dot"></td><td class="dot">●</td><td class="dot"></td><td class="dot"></td></tr>
+<tr><td>Pure vanilla extract, ¼ tsp</td><td class="dot"></td><td class="dot">●</td><td class="dot"></td><td class="dot"></td></tr>
+<tr><td>Fresh-brewed espresso, 1 shot / 60 mL</td><td class="dot"></td><td class="dot"></td><td class="dot">●</td><td class="dot"></td></tr>
+<tr><td>Large eggs, 2</td><td class="dot"></td><td class="dot"></td><td class="dot">●</td><td class="dot"></td></tr>
+<tr><td>All-purpose flour, ½ cup</td><td class="dot"></td><td class="dot"></td><td class="dot"></td><td class="dot">●</td></tr>
+<tr><td>Dutch-process cocoa powder, ⅓ cup</td><td class="dot"></td><td class="dot"></td><td class="dot"></td><td class="dot">●</td></tr>
+<tr><td>Baking soda, ¼ tsp</td><td class="dot"></td><td class="dot"></td><td class="dot"></td><td class="dot">●</td></tr>
+<tr><td>Table salt, ¼ tsp</td><td class="dot"></td><td class="dot"></td><td class="dot"></td><td class="dot">●</td></tr>
+</tbody></table></div>
+<p>5. Bake: pour into a buttered 8×8-inch pan and bake at 350 °F (175 °C) for 30–40 minutes, until a toothpick comes out with moist crumbs. Cool completely before cutting.</p>
+<h2>How to use it</h2>
+<p>Paste any ingredient list with its steps, or ask:</p>
+<ul>
+<li>"Make a recipe card for this"</li>
+<li>"Format this recipe as a table"</li>
+<li>"Visualize this recipe"</li>
+</ul>
+<h2>Install for Claude Code</h2>
+<pre><code>git clone https://github.com/christopherwhull/tabular-recipe-skill ~/.claude/skills/tabular-recipe</code></pre>
+<p>Full instructions: <a href="https://github.com/christopherwhull/tabular-recipe-skill/blob/master/SKILL.md">SKILL.md</a></p>
+</main>
+<footer>tabular-recipe-skill by Christopher Hull &middot; <a href="https://github.com/christopherwhull/tabular-recipe-skill">github.com/christopherwhull/tabular-recipe-skill</a></footer>
+</div>
+</body>
+</html>

@@ -1,5 +1,7 @@
 # tabular-recipe
 
+Documentation: [christopherwhull.github.io/tabular-recipe-skill/](https://christopherwhull.github.io/tabular-recipe-skill/)
+
 A Claude skill that converts any recipe into a beautiful tabular card — ingredients as rows, cooking actions as numbered step columns, with a dot marking which ingredients belong to each step.
 
 ## Example
